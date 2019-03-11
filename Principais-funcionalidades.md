@@ -1,3 +1,3 @@
-O cliente pode, por meio de um agenciador, procurar um serviço, contratar o serviço selecionado, e então monitorar, pagar e avaliar o mesmo. 
-Já o agenciador, pode oferecer seu serviço para o cliente. Se for contratado, deverá procurar, selecionar, e contratar os fornecedores do serviço. Então planeja e monitora o serviço, sempre atualizando o cliente sobre seu andamento. No final, deverá emitir a nota fiscal, fornecida pelos prestadores do serviço e pagá-los. 
-Por parte dos prestadores do serviço, eles podem oferecer, planejar e executar seu trabalho, emitindo a nota fiscal no término dele.
+O cliente pode, por meio de um agenciador, procurar, especificar e contratar um agenciador, e então monitorar pagar e avaliar o serviço. 
+Já o agenciador, pode oferecer seu serviço para o cliente. Se for contratado, deverá procurar, selecionar, e contratar o grupo de fornecedores do serviço. Então planeja e monitora o serviço, sempre atualizando o cliente sobre seu andamento. No final, deverá emitir a nota fiscal, fornecida pelos prestadores do serviço e pagá-los. 
+Por parte dos prestadores do serviço, eles podem oferecer, elaborar orçamento, planejar e executar seu trabalho, emitindo a nota fiscal no término dele.
