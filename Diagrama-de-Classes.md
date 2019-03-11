@@ -6,3 +6,5 @@
 No diagrama de classes de domínio utilizamos dois padrões para modelar o domínio em questão.
 O padrão de Party, para organização e pessoas unitárias. Esquema disponível por Martin Fowler em [accountability.ebook](https://martinfowler.com/apsupp/accountability.pdf).
 ![Pag. 5 accontability](https://github.com/DouglasAndC/ProjetoDisciplina/blob/master/Imagens/PatternParty.png)
+
+Há também a utilização do padrão de roles, para modelar os grupos de funcionário.Esquema disponível por Martin Fowler em [roles](https://martinfowler.com/apsupp/roles.pdf).
