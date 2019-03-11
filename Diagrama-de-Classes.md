@@ -1,1 +1,1 @@
-![Diagrama de Classe     E-Service](https://github.com/DouglasAndC/ProjetoDisciplina/blob/master/Imagens/PatternParty.png)
+![Diagrama de Classe     E-Service](https://github.com/DouglasAndC/ProjetoDisciplina/blob/master/Imagens/MainClassDiagram.png)
