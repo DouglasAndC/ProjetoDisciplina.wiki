@@ -8,3 +8,4 @@ O padrão de Party, para organização e pessoas unitárias. Esquema disponível
 ![Pag. 5 accontability](https://github.com/DouglasAndC/ProjetoDisciplina/blob/master/Imagens/PatternParty.png)
 
 Há também a utilização do padrão de roles, para modelar os grupos de funcionário.Esquema disponível por Martin Fowler em [roles](https://martinfowler.com/apsupp/roles.pdf).
+![Relationship Role  Pag. 17 roles](https://github.com/DouglasAndC/ProjetoDisciplina/blob/master/Imagens/PatternRole.png)
