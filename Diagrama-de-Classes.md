@@ -12,7 +12,7 @@ Pag. 5 accontability- Martin Fowler
 
 Há também a utilização do padrão de roles, para modelar os grupos de funcionário. Esquema disponível por Martin Fowler em [roles](https://martinfowler.com/apsupp/roles.pdf).
 ![Relationship Role  Pag. 17 roles - Martin Fowler]
-<img align="center" src"https://github.com/DouglasAndC/ProjetoDisciplina/blob/master/Imagens/PatternRole.png)
+<img src"https://github.com/DouglasAndC/ProjetoDisciplina/blob/master/Imagens/PatternRole.png)
 ">
 
 Relationship Role  Pag. 17 roles - Martin Fowler
