@@ -76,9 +76,11 @@
 <th>Ações do Ator</th>	
 <th>Ações do Sistema</th>
 </tr>
+<tr>
 <th>
 6.1 O cliente rejeita o orçamento
 6.2  O Sistema informa o Prestador de serviço.
 <th>
 <th>6.3  O Prestador elabora outro orçamento.</th>
+</tr>
 </table>	
