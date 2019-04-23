@@ -78,9 +78,10 @@
 </tr>
 <tr>
 <th>
-6.1 O cliente rejeita o orçamento
+6.1 O cliente rejeita o orçamento.
+
 6.2  O Sistema informa o Prestador de serviço.
-<th>
+</th>
 <th>6.3  O Prestador elabora outro orçamento.</th>
 </tr>
 </table>	
