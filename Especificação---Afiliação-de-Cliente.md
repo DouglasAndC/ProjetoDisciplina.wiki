@@ -50,7 +50,7 @@
 <th>
 2. O sistema valida se CPF (ou CNPJ) e email já existem no cadastro (RN1)
 
-3. Sistema exibe formulário de identificação do Cliente (nome, endereço residencial e comercial)
+3.Sistema exibe formulário de identificação do Cliente (nome, endereço residencial e comercial)
 </th>
 </tr>
 <tr>
