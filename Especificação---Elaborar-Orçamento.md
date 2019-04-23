@@ -1,13 +1,3 @@
-<style>
-table, th, td {
-  border: 1px solid black;
-  border-collapse: collapse;
-}
-th, td {
-  padding: 5px;
-  text-align: left;    
-}
-</style>
 <table style="width:100%">
 <tr>
 <th>Identificador</th>	
@@ -30,12 +20,20 @@ th, td {
 <th>RN4 e RN5</th>
 </tr>
 <tr>
-Pré-Condições	
-O cliente deve solicitar um serviço
-
-Pós-condição	O cliente deve aprovar o orçamento
-Ponto de Inclusão	Não há
-Ponto de Exclusão	Não há
+<th>Pré-Condições</th>	
+<th>O cliente deve solicitar um serviço</th>
+</tr>
+<tr>
+<th>Pós-condição</th>	
+<th>O cliente deve aprovar o orçamento</th>
+</tr>
+<tr>
+<th>Ponto de Inclusão</th>	
+<th>Não há</th>
+</tr>
+<tr>
+<th>Ponto de Exclusão</th>	
+<th>Não há</th>
 </table>	 
 Fluxo Principal
 Ações do Ator	Ações do Sistema
