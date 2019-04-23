@@ -1,3 +1,4 @@
+<center>
 <table style="width:100%">
 <tr>
 <th>Identificador</th>	
@@ -35,7 +36,7 @@
 <th>Ponto de Exclusão</th>	
 <th>Não há</th>
 </table>
-
+</center>
 <table>	 
 <tr>
 <th colspan="2">Fluxo Principal</th>
