@@ -19,6 +19,7 @@
 <th>RN4</th>
 <th>Voluntários pessoas físicas não podem ter antecedentes criminais.</th>
 </tr>
+<tr>
 <th>RN5</th>
 <th>Voluntários pessoas jurídicas devem entregar certidões negativas de probidade administrativa e inelegibilidade.</th>
 </tr>
