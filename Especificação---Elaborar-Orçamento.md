@@ -1,0 +1,54 @@
+<style>
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 5px;
+  text-align: left;    
+}
+</style>
+<table style="width:100%">
+<tr>
+<th>Identificador</th>	
+<th>UC003</th>
+</tr>
+<tr>
+<th>Nome</th>	        
+<th>Elaboração de orçamento</th>
+</tr>
+<tr>
+<th>Atores</th>	        
+<th>Prestador(principal) e Cliente</th>
+</tr>
+<tr>
+<th>Complexidade</th>     	
+<th>Alta</th>
+</tr>
+<tr>
+<th>Regras de Negócio</th>
+<th>RN4 e RN5</th>
+</tr>
+<tr>
+Pré-Condições	
+O cliente deve solicitar um serviço
+
+Pós-condição	O cliente deve aprovar o orçamento
+Ponto de Inclusão	Não há
+Ponto de Exclusão	Não há
+</table>	 
+Fluxo Principal
+Ações do Ator	Ações do Sistema
+1. O cliente solicita o orçamento do serviço.
+2. Sistema verifica a disponibilidade do Prestador de serviço
+3. Sistema envia a solicitação do orçamento para o prestador de serviço.
+4. Prestador elabora orçamento do serviço.
+5. Prestador de serviço envia o orçamento para o Sistema	6.O sistema envia o orçamento para o cliente.
+7.O cliente consulta o orçamento.
+8.O cliente aprova o orçamento.	9.O sistema informa para o prestador a confirmação do cliente.
+
+Fluxo alternativo- Passo 6 - Rejeição do orçamento
+Ações do Ator	Ações do Sistema
+6.1 O cliente rejeita o orçamento
+	6.2  O Sistema informa o Prestador de serviço.
+6.3  O Prestador elabora outro orçamento.	
