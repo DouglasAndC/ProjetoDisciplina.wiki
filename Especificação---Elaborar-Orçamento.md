@@ -40,15 +40,23 @@
 <tr>
 <th colspan="2">Fluxo Principal</th>
 </tr>
-Ações do Ator	Ações do Sistema
-1. O cliente solicita o orçamento do serviço.
+<tr>
+<th>Ações do Ator</th>	
+<th>Ações do Sistema</th>
+</tr>
+<th>1. O cliente solicita o orçamento do serviço.</th>
+<th>
 2. Sistema verifica a disponibilidade do Prestador de serviço
 3. Sistema envia a solicitação do orçamento para o prestador de serviço.
-4. Prestador elabora orçamento do serviço.
-5. Prestador de serviço envia o orçamento para o Sistema	6.O sistema envia o orçamento para o cliente.
-7.O cliente consulta o orçamento.
-8.O cliente aprova o orçamento.	9.O sistema informa para o prestador a confirmação do cliente.
-
+</th>
+<th>4. Prestador elabora orçamento do serviço.
+5. Prestador de serviço envia o orçamento para o Sistema
+</th>	
+<th>6.O sistema envia o orçamento para o cliente.</th>
+<th>7.O cliente consulta o orçamento.
+8.O cliente aprova o orçamento.</th>
+<th>9.O sistema informa para o prestador a confirmação do cliente.</th>
+</table>
 Fluxo alternativo- Passo 6 - Rejeição do orçamento
 Ações do Ator	Ações do Sistema
 6.1 O cliente rejeita o orçamento
