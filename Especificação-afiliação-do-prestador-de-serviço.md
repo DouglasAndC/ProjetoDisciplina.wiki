@@ -75,9 +75,4 @@
 <th>
 11.Sistema atualiza o candidato na rede 
 </th></tr>
-</table>
-Fluxo alternativo- Passo 6 - Rejeição do orçamento
-Ações do Ator	Ações do Sistema
-6.1 O cliente rejeita o orçamento
-6.2  O Sistema informa o Prestador de serviço.
-6.3  O Prestador elabora outro orçamento.	
+</table>	
