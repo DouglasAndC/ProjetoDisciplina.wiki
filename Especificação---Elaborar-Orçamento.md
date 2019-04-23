@@ -68,8 +68,17 @@
 <th>9.O sistema informa para o prestador a confirmação do cliente.</th>
 </tr>
 </table>
-Fluxo alternativo- Passo 6 - Rejeição do orçamento
-Ações do Ator	Ações do Sistema
+<table>
+<tr>
+<th colspan = "2">Fluxo alternativo- Passo 6 - Rejeição do orçamento</th>
+</tr>
+<tr>
+<th>Ações do Ator</th>	
+<th>Ações do Sistema</th>
+</tr>
+<th>
 6.1 O cliente rejeita o orçamento
 6.2  O Sistema informa o Prestador de serviço.
-6.3  O Prestador elabora outro orçamento.	
+<th>
+<th>6.3  O Prestador elabora outro orçamento.</th>
+</table>	
