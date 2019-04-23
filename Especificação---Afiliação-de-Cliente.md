@@ -46,24 +46,24 @@
 <th>Ações do Sistema</th>
 </tr>
 <tr>
-<th>1. Cliente informa seu email, CPF (CNPJ, se for pessoa jurídica) e senha valida </th>	
+<th>1.Cliente informa seu email, CPF (CNPJ, se for pessoa jurídica) e senha valida </th>	
 <th>
-2. O sistema valida se CPF (ou CNPJ) e email já existem no cadastro (RN1)
+2.O sistema valida se CPF (ou CNPJ) e email já existem no cadastro (RN1)
 
 3.Sistema exibe formulário de identificação do Cliente (nome, endereço residencial e comercial)
 </th>
 </tr>
 <tr>
 <th>
-4. Cliente preenche formulário de identificação e o envia.	
-5. Sistema valida e armazena os dados
+4.Cliente preenche formulário de identificação e o envia.	
+5.Sistema valida e armazena os dados
 </th>
 <th>
-6. Sistema muda o acesso do Cliente para “aguardando confirmação email”
+6.Sistema muda o acesso do Cliente para “aguardando confirmação email”
 
-7. Sistema envia o email para validação
+7.Sistema envia o email para validação
 
-8. Sistema exibe mensagem solicitando validação do email informado
+8.Sistema exibe mensagem solicitando validação do email informado
 </th>
 </tr>
 <tr>
