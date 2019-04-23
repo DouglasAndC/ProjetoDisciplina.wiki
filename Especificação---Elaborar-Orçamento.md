@@ -1,9 +1,9 @@
 
-<table widht ="200">
-<tr>
+<table width="500">
+<tr width="500">
 <th>Identificador</th>	
 <th>UC003</th>
-</tr>
+</tr width="500">
 <tr>
 <th>Nome</th>	        
 <th>Elaboração de orçamento</th>
