@@ -82,13 +82,13 @@
 
 </th>
 <th>
-2. Sistema informa que já existe Cliente na base de Clientes filiados
+2.Sistema informa que já existe Cliente na base de Clientes filiados
 
-3. Sistema pede para o cliente entre em contato com o suporte
+3.Sistema pede para o cliente entre em contato com o suporte
 
-4. Sistema volta para página de afiliação
+4.Sistema volta para página de afiliação
 
-5. Volta para pagina inicial
+5.Volta para pagina inicial
 </th>
 </tr>
 </table>
