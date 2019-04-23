@@ -71,4 +71,21 @@
 <th>10. Sistema muda acesso do cliente para “padraoCliente”</th>
 </tr>
 </table>
+<table>
+<tr><th colspan="2">Fluxo Alternativo – Passo 2: email, cpf já existentes</th></tr>
+<tr>
+<th>Ações do Ator</th>
+<th>Ações do Sistema</th>
+</tr>
+<tr>
+<th>
 
+</th>
+<th>
+2.	Sistema informa que já existe Cliente na base de Clientes filiados
+3.	Sistema pede para o cliente entre em contato com o suporte
+4.	Sistema volta para página de afiliação
+5.	Volta para pagina inicial 
+</th>
+</tr>
+</table>
