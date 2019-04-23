@@ -53,9 +53,9 @@
 </tr>
 <tr>
 <th>
-4. Prestador elabora orçamento do serviço.
+4.Prestador elabora orçamento do serviço.
 
-5. Prestador de serviço envia o orçamento para o Sistema
+5.Prestador de serviço envia o orçamento para o Sistema
 </th>	
 <th>6.O sistema envia o orçamento para o cliente.</th>
 </tr>
@@ -70,5 +70,5 @@
 Fluxo alternativo- Passo 6 - Rejeição do orçamento
 Ações do Ator	Ações do Sistema
 6.1 O cliente rejeita o orçamento
-	6.2  O Sistema informa o Prestador de serviço.
+6.2  O Sistema informa o Prestador de serviço.
 6.3  O Prestador elabora outro orçamento.	
