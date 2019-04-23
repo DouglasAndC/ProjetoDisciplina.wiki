@@ -47,17 +47,22 @@
 <th>1. O cliente solicita o orçamento do serviço.</th>
 <th>
 2. Sistema verifica a disponibilidade do Prestador de serviço
+
 3. Sistema envia a solicitação do orçamento para o prestador de serviço.
 </th>
 </tr>
 <tr>
-<th>4. Prestador elabora orçamento do serviço.
+<th>
+4. Prestador elabora orçamento do serviço.
+
 5. Prestador de serviço envia o orçamento para o Sistema
 </th>	
 <th>6.O sistema envia o orçamento para o cliente.</th>
 </tr>
 <tr>
-<th>7.O cliente consulta o orçamento.
+<th>
+7.O cliente consulta o orçamento.
+
 8.O cliente aprova o orçamento.</th>
 <th>9.O sistema informa para o prestador a confirmação do cliente.</th>
 </tr>
