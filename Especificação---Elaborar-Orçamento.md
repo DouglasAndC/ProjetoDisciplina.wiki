@@ -1,9 +1,9 @@
 
-<table width="500">
-<tr width="5">
+<table>
+<tr>
 <th>Identificador</th>	
 <th>UC003</th>
-</tr width="5">
+</tr>
 <tr>
 <th>Nome</th>	        
 <th>Elaboração de orçamento</th>
@@ -37,7 +37,7 @@
 <th>Não há</th>
 </table>
 
-<table widht ="200">	 
+<table>	 
 <tr>
 <th colspan="2">Fluxo Principal</th>
 </tr>
@@ -68,7 +68,7 @@
 <th>9.O sistema informa para o prestador a confirmação do cliente.</th>
 </tr>
 </table>
-<table widht ="200">
+<table>
 <tr>
 <th colspan = "2">Fluxo alternativo- Passo 6 - Rejeição do orçamento</th>
 </tr>
