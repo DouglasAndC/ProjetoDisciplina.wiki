@@ -34,8 +34,12 @@
 <tr>
 <th>Ponto de Exclusão</th>	
 <th>Não há</th>
-</table>	 
-Fluxo Principal
+</table>
+
+<table>	 
+<tr>
+<th colspan="2">Fluxo Principal</th>
+</tr>
 Ações do Ator	Ações do Sistema
 1. O cliente solicita o orçamento do serviço.
 2. Sistema verifica a disponibilidade do Prestador de serviço
