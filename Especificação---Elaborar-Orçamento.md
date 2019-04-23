@@ -20,7 +20,7 @@
 </tr>
 <tr>
 <th>Regras de Negócio</th>
-<th>RN4 e RN5</th>
+<th>RN6,RN7 e RN8</th>
 </tr>
 <tr>
 <th>Pré-Condições</th>	
