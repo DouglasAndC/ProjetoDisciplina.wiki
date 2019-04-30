@@ -22,7 +22,7 @@
 </tr>
 <tr>
 <th>Pré-Condições</th>	
-<th>Formulário de afiliação</th>
+<th>Formulário de afiliação exibido</th>
 </tr>
 <tr>
 <th>Pós-condição</th>	
