@@ -90,7 +90,22 @@
 
 16. Cliente envia a aprovação para o Sistema.
 </th>
-<th>16. O Sitema envia a aprovação para o Prestador.</th>
+<th>17. O Sitema envia a aprovação para o Prestador.</th>
+</tr>
+</table>
+<table>
+<tr>
+<th colspan = "2">Fluxo alternativo- Passo 7 - Prestador Indisponível</th>
+</tr>
+<tr>
+<th>Ações do Ator</th>	
+<th>Ações do Sistema</th>
+</tr>
+<tr>
+<th>
+7.1 Prestador recusa a solicitação do serviço.
+</th>
+<th>7.2 Sistema mostra outros Prestadores para o cliente.</th>
 </tr>
 </table>
 <table>
