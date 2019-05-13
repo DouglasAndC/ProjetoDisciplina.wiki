@@ -73,7 +73,7 @@
 <th>
 10. Sistema valida o(s) horário(s).
 
-11. Sistema envia o(s) horário(s) para o prestador.
+11.Sistema envia o(s) horário(s) para o prestador.
 </th>
 </tr>
 <tr>
