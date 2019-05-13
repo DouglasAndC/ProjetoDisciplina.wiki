@@ -95,7 +95,7 @@
 </table>
 <table>
 <tr>
-<th colspan = "2">Fluxo alternativo- Passo 6 - Rejeição do orçamento</th>
+<th colspan = "2">Fluxo alternativo- Passo 15 - Rejeição do orçamento</th>
 </tr>
 <tr>
 <th>Ações do Ator</th>	
@@ -103,10 +103,12 @@
 </tr>
 <tr>
 <th>
-6.1 O cliente rejeita o orçamento.
-
-6.2  O Sistema informa o Prestador de serviço.
+15.1 O cliente rejeita o orçamento.
 </th>
-<th>6.3  O Prestador elabora outro orçamento.</th>
+<th>15.2  O Sistema informa o Prestador de serviço.</th>
+</tr>
+<tr>
+<th>15.3 Prestador elabora outro orçamento.</th>
+<th></th>
 </tr>
 </table>	
