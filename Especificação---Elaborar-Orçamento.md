@@ -47,27 +47,47 @@
 <th>Ações do Ator</th>	
 <th>Ações do Sistema</th>
 </tr>
-<th>1. O cliente solicita o orçamento do serviço.</th>
+<th>1. Cliente procura qual serviço ele quer solicitar.</th>
 <th>
-2. Sistema verifica a disponibilidade do Prestador de serviço
-
-3. Sistema envia a solicitação do orçamento para o prestador de serviço.
+2. Sistema envia os prestadores disponiveis para realizar o serviço.
 </th>
 </tr>
 <tr>
 <th>
-4.Prestador elabora orçamento do serviço.
-
-5.Prestador de serviço envia o orçamento para o Sistema
+3. Cliente seleciona um prestador de serviço.
 </th>	
-<th>6.O sistema envia o orçamento para o cliente.</th>
+<th>4. Sistema exibi os dados do prestador.</th>
 </tr>
 <tr>
 <th>
-7.O cliente consulta o orçamento.
-
-8.O cliente aprova o orçamento.</th>
-<th>9.O sistema informa para o prestador a confirmação do cliente.</th>
+5. Cliente solicita o serviço do prestador selecionado.
+</th>
+<th>6. Sistema envia a solicitação para o prestador.</th>
+</tr>
+<tr>
+<th>7. Prestador verifica disponibilidade.</th>
+<th>8. Sistema valida o contrato.</th>
+</tr>
+<tr>
+<th>9. Cliente escolhe o(s) horário(s).</th>
+<th>
+10. Sistema valida o(s) horário(s).
+11. Sistema envia o(s) horário(s) para o prestador.
+</th>
+</tr>
+<tr>
+<th>
+12. Prestador elabora o orçamento.
+13. Prestador envia o orçamento para o Sistema.
+</th>
+<th>14. Sistema envia o orçamento para o cliente.</th>
+</tr>
+<tr>
+<th>
+15. Cliente aprova o orçamento
+16. Cliente envia a aprovação para o Sistema.
+</th>
+<th>16. O Sitema envia a aprovação para o Prestador.</th>
 </tr>
 </table>
 <table>
