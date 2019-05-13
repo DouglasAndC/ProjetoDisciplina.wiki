@@ -49,7 +49,7 @@
 </tr>
 <th>1. Cliente procura qual serviço ele quer solicitar.</th>
 <th>
-2. Sistema envia os prestadores disponiveis para realizar o serviço.
+2. Sistema envia os prestadores disponíveis para realizar o serviço.
 </th>
 </tr>
 <tr>
@@ -72,12 +72,14 @@
 <th>9. Cliente escolhe o(s) horário(s).</th>
 <th>
 10. Sistema valida o(s) horário(s).
+
 11. Sistema envia o(s) horário(s) para o prestador.
 </th>
 </tr>
 <tr>
 <th>
 12. Prestador elabora o orçamento.
+
 13. Prestador envia o orçamento para o Sistema.
 </th>
 <th>14. Sistema envia o orçamento para o cliente.</th>
@@ -85,6 +87,7 @@
 <tr>
 <th>
 15. Cliente aprova o orçamento
+
 16. Cliente envia a aprovação para o Sistema.
 </th>
 <th>16. O Sitema envia a aprovação para o Prestador.</th>
