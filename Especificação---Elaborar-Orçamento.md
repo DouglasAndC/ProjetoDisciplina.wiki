@@ -64,12 +64,14 @@
 </th>
 <th>
 6. Sistema valida o contrato.
+
 7. Sistema envia o contrato para o cliente e para o prestador.
 </th>
 </tr>
 <tr>
 <th>
 8. Prestador elabora o orçamento.
+
 9. Prestador envia o orçamento para o Sistema
 </th>
 <th>. 10.Sistema envia o orçamento para o Cliente.</th>
@@ -77,6 +79,7 @@
 <tr>
 <th>
 11. Cliente aprova o orçamento.
+
 12. Cliente envia a aprovação para o Sistema.
 </th>
 <th>
