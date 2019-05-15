@@ -62,40 +62,31 @@
 <th>
 5. Cliente solicita o serviço do prestador selecionado.
 </th>
-<th>6. Sistema envia a solicitação para o prestador.</th>
-</tr>
-<tr>
-<th>7. Prestador verifica disponibilidade.</th>
-<th>8. Sistema valida o contrato.</th>
-</tr>
-<tr>
-<th>9. Cliente escolhe o(s) horário(s).</th>
 <th>
-10. Sistema valida o(s) horário(s).
-
-11.Sistema envia o(s) horário(s) para o prestador.
+6. Sistema valida o contrato.
+7. Sistema envia o contrato para o cliente e para o prestador.
 </th>
 </tr>
 <tr>
 <th>
-12. Prestador elabora o orçamento.
-
-13. Prestador envia o orçamento para o Sistema.
+8. Prestador elabora o orçamento.
+9. Prestador envia o orçamento para o Sistema
 </th>
-<th>14. Sistema envia o orçamento para o cliente.</th>
+<th>. 10.Sistema envia o orçamento para o Cliente.</th>
 </tr>
 <tr>
 <th>
-15. Cliente aprova o orçamento
-
-16. Cliente envia a aprovação para o Sistema.
+11. Cliente aprova o orçamento.
+12. Cliente envia a aprovação para o Sistema.
 </th>
-<th>17. O Sitema envia a aprovação para o Prestador.</th>
+<th>
+13. Sistema valida a aprovação para o Prestador.
+</th>
 </tr>
 </table>
 <table>
 <tr>
-<th colspan = "2">Fluxo alternativo- Passo 7 - Prestador Indisponível</th>
+<th colspan = "2">Fluxo alternativo- Passo 11 - Rejeição do orçamento</th>
 </tr>
 <tr>
 <th>Ações do Ator</th>	
@@ -103,27 +94,12 @@
 </tr>
 <tr>
 <th>
-7.1 Prestador recusa a solicitação do serviço.
+11.1 O cliente rejeita o orçamento.
 </th>
-<th>7.2 Sistema mostra outros Prestadores para o cliente.</th>
-</tr>
-</table>
-<table>
-<tr>
-<th colspan = "2">Fluxo alternativo- Passo 15 - Rejeição do orçamento</th>
+<th>11.2  O Sistema informa o Prestador de serviço.</th>
 </tr>
 <tr>
-<th>Ações do Ator</th>	
-<th>Ações do Sistema</th>
-</tr>
-<tr>
-<th>
-15.1 O cliente rejeita o orçamento.
-</th>
-<th>15.2  O Sistema informa o Prestador de serviço.</th>
-</tr>
-<tr>
-<th>15.3 Prestador elabora outro orçamento.</th>
+<th>11.3 Prestador elabora outro orçamento.</th>
 <th></th>
 </tr>
 </table>	
