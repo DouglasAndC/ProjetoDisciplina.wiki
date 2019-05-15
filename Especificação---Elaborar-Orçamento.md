@@ -1,5 +1,4 @@
 
-***
 <h1>Feito por Mateus Mosquera Vaz Pinto</h1>
 <table>
 <tr>
@@ -106,3 +105,5 @@
 <th></th>
 </tr>
 </table>	
+***
+![](Imagens/ElaborarOrçamento- Diagrama de sequência.png)
