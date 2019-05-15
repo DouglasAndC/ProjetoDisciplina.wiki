@@ -105,5 +105,5 @@
 <th></th>
 </tr>
 </table>	
-***
+
 ![](Imagens/ElaborarOrçamento- Diagrama de sequência.png)
