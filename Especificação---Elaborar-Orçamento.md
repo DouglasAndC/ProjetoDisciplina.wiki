@@ -104,6 +104,4 @@
 <th>11.3 Prestador elabora outro orçamento.</th>
 <th></th>
 </tr>
-</table>	
-
-![](Imagens/ElaborarOrçamento- Diagrama de sequência.png)
+</table>	![](Imagens/ElaborarOrçamento- Diagrama de sequência.png)
