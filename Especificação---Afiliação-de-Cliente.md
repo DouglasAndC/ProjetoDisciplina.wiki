@@ -18,7 +18,7 @@
 </tr>
 <tr>
 <th>Regras de Negócio</th>	
-<th><a href="https://github.com/DouglasAndC/ProjetoDisciplina/wiki/Diagrama-de-casos-de-uso">RN1, RN2 e RN3</a></th>
+<th><a href="https://github.com/DouglasAndC/ProjetoDisciplina/wiki/Regras-de-neg%C3%B3cio">RN1, RN2 e RN3</a></th>
 </tr>
 <tr>
 <th>Pré-Condições</th>	
