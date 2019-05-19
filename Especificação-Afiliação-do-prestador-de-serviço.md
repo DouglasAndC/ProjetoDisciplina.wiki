@@ -18,7 +18,7 @@
 </tr>
 <tr>
 <th>Regras de Negócio</th>
-<th>RN1, RN2, RN3 e RN4</th>
+<th><a href="https://github.com/DouglasAndC/ProjetoDisciplina/wiki/Regras-de-neg%C3%B3cio">RN1, RN2, RN3 e RN4</a></th>
 </tr>
 <tr>
 <th>Pré-Condições</th>	
