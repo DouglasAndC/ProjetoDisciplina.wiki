@@ -93,3 +93,17 @@
 </th>
 </tr>
 </table>
+<table>
+<tr><th colspan="2">Fluxo Alternativo – Passo 8: email não confirmado em 24 horas</th></tr>
+<tr>
+<th>Ações do Ator</th>
+<th>Ações do Sistema</th>
+</tr>
+<tr>
+<th>
+</th>
+<th>
+9.Sistema apaga a instância do Cliente 
+</th>
+</tr>
+</table>
