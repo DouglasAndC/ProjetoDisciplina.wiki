@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <th>Regras de Negócio</th>
-<th>RN6,RN7 e RN8</th>
+<th><a href="https://github.com/DouglasAndC/ProjetoDisciplina/wiki/Regras-de-neg%C3%B3cio"RN6,RN7 e RN8</a></th>
 </tr>
 <tr>
 <th>Pré-Condições</th>	
@@ -105,7 +105,3 @@
 <th></th>
 </tr>
 </table>
-
-## Diagrama de Sequência
-
-![diagrama de sequencia](https://github.com/DouglasAndC/ProjetoDisciplina/blob/master/Imagens/ElaborarOr%C3%A7amento-%20Diagrama%20de%20sequ%C3%AAncia.png)
