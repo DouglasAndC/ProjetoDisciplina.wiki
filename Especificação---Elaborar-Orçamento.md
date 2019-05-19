@@ -23,11 +23,11 @@
 </tr>
 <tr>
 <th>Pré-Condições</th>	
-<th>O cliente deve solicitar um serviço</th>
+<th>O Cliente deve ter elaborado uma demanda de serviço</th>
 </tr>
 <tr>
 <th>Pós-condição</th>	
-<th>O cliente deve aprovar o orçamento</th>
+<th>O Prestador propõem um contrato</th>
 </tr>
 <tr>
 <th>Ponto de Inclusão</th>	
@@ -46,62 +46,32 @@
 <th>Ações do Ator</th>	
 <th>Ações do Sistema</th>
 </tr>
-<th>1. Cliente procura qual serviço ele quer solicitar.</th>
+<th>1. Prestador realiza o login.</th>
 <th>
-2. Sistema envia os prestadores disponíveis para realizar o serviço.
+2. Sistema valida o Acesso.
 </th>
 </tr>
 <tr>
 <th>
-3. Cliente seleciona um prestador de serviço.
+3. Prestador busca por Demandas.
 </th>	
-<th>4. Sistema exibi os dados do prestador.</th>
+<th>4. Sistema retorna a identificação da demanda.</th>
 </tr>
 <tr>
 <th>
-5. Cliente solicita o serviço do prestador selecionado.
+5. Prestador cria um orçamento.
 </th>
 <th>
-6. Sistema valida o contrato.
+6. Sistema gera valor ao orçamento.
 
-7. Sistema envia o contrato para o cliente e para o prestador.
+7. Sistema retornar o valor para o Prestador.
 </th>
 </tr>
 <tr>
 <th>
-8. Prestador elabora o orçamento.
-
-9. Prestador envia o orçamento para o Sistema
+8. Prestador propõem o Contrato.
 </th>
-<th>. 10.Sistema envia o orçamento para o Cliente.</th>
-</tr>
-<tr>
-<th>
-11. Cliente aprova o orçamento.
-
-12. Cliente envia a aprovação para o Sistema.
-</th>
-<th>
-13. Sistema valida a aprovação para o Prestador.
-</th>
+<th>9.Sistema cria um contrato para aprovação.</th>
 </tr>
 </table>
-<table>
-<tr>
-<th colspan = "2">Fluxo alternativo- Passo 11 - Rejeição do orçamento</th>
-</tr>
-<tr>
-<th>Ações do Ator</th>	
-<th>Ações do Sistema</th>
-</tr>
-<tr>
-<th>
-11.1 O cliente rejeita o orçamento.
-</th>
-<th>11.2  O Sistema informa o Prestador de serviço.</th>
-</tr>
-<tr>
-<th>11.3 Prestador elabora outro orçamento.</th>
-<th></th>
-</tr>
-</table>
+
