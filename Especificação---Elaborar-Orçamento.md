@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <th>Regras de Negócio</th>
-<th><a href="https://github.com/DouglasAndC/ProjetoDisciplina/wiki/Regras-de-neg%C3%B3cio"RN6,RN7 e RN8</a></th>
+<th><a href="https://github.com/DouglasAndC/ProjetoDisciplina/wiki/Regras-de-neg%C3%B3cio">RN6,RN7 e RN8</a></th>
 </tr>
 <tr>
 <th>Pré-Condições</th>	
